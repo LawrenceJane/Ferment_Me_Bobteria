@@ -500,7 +500,7 @@ The series should not be interpreted as a universal yogurt fermentation profile.
 The root mean square error (RMSE) can be used to quantify the difference between model predictions and reference observations:
 
 $$
-\operatorname{RMSE}= \sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat y_i)^2}
+\mathrm{RMSE} = \sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat{y}_i)^2}
 $$
 
 where:
