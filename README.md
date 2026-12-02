@@ -519,7 +519,7 @@ If the same observations are used both to optimise parameters and to report mode
 
 The dashboard below shows an example of the simulator's output, including bacterial growth, lactose consumption, lactic acid production, and pH evolution compared with experimental reference data.
 
-![Yogurt Fermentation Simulation](images/[Screenshot 2026-10-04 102420.png](https://github.com/LawrenceJane/Ferment_Me_Bobteria/blob/main/Screenshot%202026-10-04%20102420.png "Screenshot 2026-10-04 102420.png")
+![Yogurt Fermentation Simulation](images/[Screenshot 2026-10-04 102420.png]
 Figure_1 Example model simulation. Curves represent simulated results, while experimental markers represent reference pH data.
 
 **Interactive Dashboard**
